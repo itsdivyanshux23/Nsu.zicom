@@ -1,57 +1,39 @@
-# Nsu.zicom
-Camera sell company cheap and affordable price 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>NSU Trading – Camera Store</title>
-  <link rel="stylesheet" href="css/styles.css">
-</head>
-<body>
-  <header>
-    <h1>NSU Trading</h1>
-    <p>Quality Cameras from ₹200 to ₹50,000</p>
-  </header>
+# NSU Trading — CCTV and security solutions website
 
-  <main class="gallery">
-    <!-- Repeat this block for each camera -->
-    <div class="product-card">
-      <img src="images/camera1.jpg" alt="Camera Model X">
-      <h2>Camera Model X</h2>
-      <p>₹12,999</p>
-      <button>Add to Cart</button>
-    </div>
-    <!-- … more .product-card blocks … -->
-  </main>
+A static, single-page website concept for presenting CCTV and security products and inviting visitors to make contact.
 
-  <footer>
-    <p>© 2025 NSU Trading. All rights reserved.</p>
-  </footer>
-</body>
-</html>
-body { font-family: sans-serif; margin: 0; padding: 0; }
-header { text-align: center; padding: 2rem; background: #f4f4f4; }
-.gallery {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 1rem;
-  padding: 1rem;
-}
-.product-card {
-  border: 1px solid #ddd;
-  border-radius: 8px;
-  padding: 1rem;
-  text-align: center;
-}
-.product-card img {
-  max-width: 100%;
-  height: auto;
-  border-radius: 4px;
-}
-button {
-  margin-top: .5rem;
-  padding: .5rem 1rem;
-  border: none;
-  border-radius: 4px;
-  cursor: pointer;
-}
+## Run locally
+
+The site is plain HTML, CSS, and JavaScript. No package installation or build step is required.
+
+From the repository root, start a local server:
+
+```bash
+python -m http.server 8000
+```
+
+Open [http://localhost:8000](http://localhost:8000).
+
+The GitHub Pages entrypoint is `index.html`. The original `index2.html` source is retained.
+
+## Project structure
+
+- `index.html` — root page used by static hosting (added in the companion entrypoint change).
+- `index2.html` — original page source.
+- `README.md` — project setup and limitations.
+
+The page uses inline CSS and JavaScript. Font Awesome is loaded from a public CDN, so its icons require an internet connection.
+
+## Current limitations
+
+This repository is a front-end demonstration, not a complete commerce or customer-enquiry system.
+
+- The contact form currently displays a browser alert and resets the fields. It does not send the message to a server or email address.
+- No backend, database, order processing, payment integration, or inventory service is included.
+- Product information and prices are presentation content; they are not connected to live stock or pricing data.
+
+Before using the site for real customer enquiries or orders, connect the form to a trusted backend and implement server-side validation, secure order handling, and a payment provider where required.
+
+## Validation
+
+There is no package manifest or automated test suite. A manual smoke test is to open the page through the local server and check navigation, responsive layout, product sections, and the contact-form alert. This does not validate message delivery or any commerce workflow.
